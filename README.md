@@ -17,3 +17,4 @@ This repository contains all the assignments for the SMIT Online Backend Develop
 - `Assignment_12/`: Contains the files for Assignment 12 (Node.js Fundamentals: npm, Core Modules, HTTP Server, Events & Streams).
 - `Assignment_13/`: Contains the files for Assignment 13 (Express.js REST APIs & MVC Architecture: Employee Task Management and Library Management).
 - `Assignment_14/`: Contains the files for Assignment 14 (MongoDB Integration with Mongoose: Library Management REST API using MVC Architecture and CRUD Operations).
+- `Assignment_15/`: Contains the files for Assignment 15 (Student Profile & Secure Account Management System: a REST API built with Node.js, Express.js and MongoDB Atlas, using JWT authentication, Cloudinary image upload, Nodemailer emails, role-based access control and API security).
