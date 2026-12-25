@@ -22,3 +22,4 @@ Assignment 16 ke mutabiq ye line bana sakte hain:
 `Assignment_16/`: Contains the files for Assignment 16 (Secure User Account & Password Recovery System using Node.js, Express.js, MongoDB, Multer, Cloudinary, Nodemailer, and bcrypt).
 - `Assignment_17/`: Contains the files for Assignment 17 (Real-Time Chat Application with Database Integration using Socket.IO and MongoDB).
 `Assignment_18/`: Contains the files for Assignment 18 (Inventory Management Application with PostgreSQL using Node.js, Express.js, Sequelize ORM, REST APIs, and CRUD Operations).
+`Assignment_19/`: Contains the files for Assignment 19 (Online Fitness Membership System with Stripe Payment Integration using HTML, CSS, JavaScript, Node.js, Express.js, Stripe Checkout, Monthly Subscriptions, Webhooks, and Swagger API Documentation).
